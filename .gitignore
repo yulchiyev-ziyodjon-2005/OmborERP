@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# SQLite ma'lumotlar bazasi (ishga tushganda avtomatik yaratiladi)
+backend/*.db
+backend/*.sqlite3
+
+# Frontend build va paketlar
+frontend/node_modules/
+frontend/dist/
+.vite/
+frontend/.vite/
+*.tsbuildinfo
+
+# Muhit o'zgaruvchilari va OS fayllari
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
